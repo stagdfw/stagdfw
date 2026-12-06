@@ -2573,3 +2573,45 @@ button:hover,
 #clients img[src="Clients/tmp7ie4b04o.webp"] {
     filter: brightness(0);
 }
+
+/* Selected Stills - Photography Gallery */
+
+#photography .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto;
+    align-items: start;
+}
+
+#photography .photo-column {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+#photography .photo-gallery img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0;
+}
+
+/* Mobile Photography Gallery */
+
+@media screen and (max-width: 736px) {
+    #photography .photo-gallery,
+    #photography .photo-column {
+        gap: 4px;
+    }
+}
+
+/* Hide lightbox when closed */
+
+#photo-lightbox:not([open]) {
+    display: none;
+}
